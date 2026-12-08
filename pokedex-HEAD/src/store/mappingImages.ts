@@ -1,0 +1,31 @@
+// src/assets/pokemonImages.ts
+import { ImageSourcePropType } from 'react-native';
+
+export const pokemonImages: Record<string, ImageSourcePropType> = {
+  '001': require('../assets/images/001.png'),
+  '002': require('../assets/images/002.png'),
+  '003': require('../assets/images/003.png'),
+  '004': require('../assets/images/004.png'),
+  '005': require('../assets/images/005.png'),
+ '006': require('../assets/images/006.png'),
+//   '007': require('../assets/images/007.png'),
+//   '008': require('../assets/images/008.png'),
+//   '009': require('../assets/images/009.png'),
+//   '015': require('../assets/images/015.png'),
+//   '025': require('../assets/images/025.png'),
+//   '035': require('../assets/images/035.png'),
+//   '051': require('../assets/images/051.png'),
+//   '095': require('../assets/images/095.png'),
+//   '108': require('../assets/images/108.png'),
+//   '109': require('../assets/images/109.png'),
+//   '151': require('../assets/images/151.png'),
+//   '245': require('../assets/images/245.png'),
+//   '306': require('../assets/images/306.png'),
+//   '384': require('../assets/images/384.png'),
+//   '448': require('../assets/images/448.png'),
+//   '497': require('../assets/images/497.png'),
+//   '571': require('../assets/images/571.png'),
+//   '609': require('../assets/images/609.png'),
+//   '613': require('../assets/images/613.png'),
+//   '733': require('../assets/images/733.png'),
+};
