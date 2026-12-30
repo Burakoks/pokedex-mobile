@@ -1,0 +1,71 @@
+# macOS
+.DS_Store
+Thumbs.db
+
+# Xcode / iOS
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.xcuserstate
+**/.xcode.env.local
+ios/Pods/
+
+# Android / IntelliJ
+.gradle/
+.idea/
+.cxx/
+*.iml
+*.hprof
+local.properties
+android/.gradle/
+android/app/build/
+**/build/
+*.keystore
+!debug.keystore
+.kotlin/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+.eslintcache
+.metro-health-check*
+
+# React Native / Metro
+*.jsbundle
+*.orig
+*.rej
+
+# Ruby / CocoaPods
+vendor/bundle/
+
+# Fastlane
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
